@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SquareNumber", "SquareNumber.csproj", "{9B694082-E860-4B88-B6AC-561E80B20774}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SquareNumbersTest", "..\SquareNumbersTest\SquareNumbersTest.csproj", "{762786F9-6457-4115-A1DF-6CA95C46CE81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B694082-E860-4B88-B6AC-561E80B20774}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B694082-E860-4B88-B6AC-561E80B20774}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B694082-E860-4B88-B6AC-561E80B20774}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B694082-E860-4B88-B6AC-561E80B20774}.Release|Any CPU.Build.0 = Release|Any CPU
+		{762786F9-6457-4115-A1DF-6CA95C46CE81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{762786F9-6457-4115-A1DF-6CA95C46CE81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{762786F9-6457-4115-A1DF-6CA95C46CE81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{762786F9-6457-4115-A1DF-6CA95C46CE81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {907408E0-AEA7-4243-A268-6482100C2D0E}
+	EndGlobalSection
+EndGlobal
